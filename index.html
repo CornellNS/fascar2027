@@ -5,29 +5,296 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>FASCAR 2027 | FASCAR Productions</title>
-  <meta name="description" content="FASCAR 2027 is a stock car racing game for iPhone. Read about the game, player privacy and family controls.">
+  <title>FASCAR 2027 | Stock car racing for iPhone</title>
+  <meta name="description" content="Build your stock car team, qualify and chase gold trophies in FASCAR 2027 for iPhone. Explore 16 tracks and our plans for ranked multiplayer racing.">
   <link rel="icon" href="flag.svg" type="image/svg+xml">
+  <link rel="preload" href="Oxanium-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="start.css">
 </head>
-<body>
-  <div class="cover">
-    <img class="race" src="dyyson.jpg" width="1536" height="768" alt="The pack races under the lights at Dyyson in FASCAR 2027.">
-    <header>
-      <span class="publisher">FASCAR Productions</span>
-      <a href="privacy/">Privacy policy</a>
-    </header>
-    <main>
-      <h1><img src="fascar.png" width="2048" height="460" alt="FASCAR"> <span>2027</span></h1>
-      <p>Stock car racing for iPhone</p>
-    </main>
-  </div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="FASCAR 2027 home">
+        <img src="images/wordmark.png" width="820" height="184" alt="FASCAR">
+        <span>2027</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Game sections">
+        <a href="#multiplayer">Multiplayer</a>
+        <a href="#career">Career</a>
+        <a href="#garage">Garage</a>
+        <a href="#racing">Racing</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#trophies">Trophies</a>
+      </nav>
+      <details class="mobile-nav">
+        <summary>Menu<span class="menu-icon" aria-hidden="true"></span></summary>
+        <nav aria-label="Game sections">
+          <a href="#multiplayer">Multiplayer</a>
+          <a href="#career">Career</a>
+          <a href="#garage">Garage</a>
+          <a href="#racing">Racing</a>
+          <a href="#tracks">Tracks</a>
+          <a href="#trophies">Trophies</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="hero-photo" src="dyyson.jpg" width="1536" height="768" fetchpriority="high"
+           alt="Two stock cars lead the pack under the lights at Dyyson International Speedway.">
+      <div class="wrap hero-inner">
+        <p class="kicker"><span class="stripes" aria-hidden="true"></span>Stock car racing for iPhone</p>
+        <h1 id="headline"><span>Race for the</span> <span>King Cup</span></h1>
+        <p class="intro">Build your team, customize your stock car and fight your way through the field.</p>
+        <div class="hero-foot">
+          <a class="explore" href="#career">
+            Explore the Game
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+          </a>
+          <div class="venue">
+            <img src="images/map-dyyson.png" width="240" height="135" alt="" aria-hidden="true">
+            <div><strong>Dyyson International Speedway</strong><span>Dyyson Beach, FL</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature future" id="multiplayer" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="future-lead">
+          <div class="future-copy">
+            <p class="kicker"><span class="stripes" aria-hidden="true"></span>Ranked multiplayer <span class="planned">Planned feature</span></p>
+            <h2 id="future-heading">The future is <span>ranked.</span></h2>
+            <p class="battle">The battle for 12th should feel like the battle for the win.</p>
+            <p>Winning by a whole lap gets old. As fans, we’ve waited for a mobile stock car game where qualifying matters and the finish comes down to inches.</p>
+          </div>
+          <figure class="race-shot">
+            <img src="images/king-ring-rival-1055.webp"
+                 srcset="images/king-ring-rival-1055.webp 1055w, images/king-ring-rival-1688.webp 1688w, images/king-ring-rival-2532.webp 2532w"
+                 sizes="(max-width: 960px) 90vw, (max-width: 1454px) 51vw, 742px" width="2532" height="1170"
+                 alt="Running 13th at King Ring, chasing the blue No. 24. The driver label points to Waldron in 12th." decoding="async">
+            <figcaption>
+              <span>King Ring gameplay · AI opponent shown</span>
+              <button type="button" popovertarget="rival-view" aria-label="Enlarge King Ring gameplay screenshot">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                Enlarge
+              </button>
+            </figcaption>
+          </figure>
+          <div popover id="rival-view" role="dialog" aria-label="King Ring gameplay">
+            <div class="shot-frame">
+              <img src="images/king-ring-rival-2532.webp" width="2532" height="1170" loading="lazy"
+                   alt="The position marker identifies Waldron, the AI driver in the blue No. 24, as the next car to pass.">
+            </div>
+            <div class="shot-caption">
+              <span>King Ring · AI opponent shown</span>
+              <button type="button" popovertarget="rival-view" popovertargetaction="hide">
+                Close
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 5 14 14M5 19 19 5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <dl class="ambitions" aria-label="Our goals for multiplayer">
+          <div>
+            <dt>
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 5h22v13l-11 9-11-9Z"/><path class="accent" d="m10 14 6-4 6 4m-12 6 6-4 6 4"/></svg>
+              Ranked racing
+            </dt>
+            <dd>Race other players online and earn your place in the standings.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 22V12l2-4h7l2 4v10l-2 3H5Zm15-3V9l2-4h7l2 4v10l-2 3h-7Z"/><path class="accent" d="M6 14h5m10-3h5M6 20h5m10-3h5"/></svg>
+              Close competition
+            </dt>
+            <dd>Match with drivers near your skill level so there’s a battle wherever you start.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 5h24v8H4Zm0 13h24v8H4Zm4-9h6M8 22h6"/><path class="accent" d="M20 9h1m2 0h1m-4 13h1m2 0h1"/></svg>
+              Dependable servers
+            </dt>
+            <dd>Keep both drivers in sync when there’s barely an inch between their doors.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M10 5h12l5 6v13l-6 3H10l-5-3V11Zm-5 6h22M5 18h15l4-7"/><path class="accent" d="M10 22h3m2 0h3"/></svg>
+              Smarter AI
+            </dt>
+            <dd>Build rivals that know when to defend a line or set up a pass in Career and online.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="feature" id="career" aria-labelledby="career-heading">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="kicker"><span class="stripes" aria-hidden="true"></span>Career mode</p>
+          <h2 id="career-heading">Start your career</h2>
+          <p>Pick your driver, name your team and sign with Revvy, Faxst or Apex. Your first season starts at King Ring, where you’ll line up for the opening round of the King Cup.</p>
+        </div>
+        <div class="photo team">
+          <img src="images/team-1266.webp" srcset="images/team-1266.webp 1266w, images/team-2110.webp 2110w"
+               sizes="(max-width: 760px) 142vw, (max-width: 1454px) 78vw, 1120px" width="2110" height="975"
+               alt="Cedar Racing’s driver stands beside the blue No. 27 in the team garage." loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="feature tint" id="garage" aria-labelledby="garage-heading">
+      <div class="wrap split reverse">
+        <div class="copy">
+          <p class="kicker"><span class="stripes" aria-hidden="true"></span>Garage</p>
+          <h2 id="garage-heading">Make it yours</h2>
+          <p>Choose a race number, mix three paint colors and sign sponsors for nine spots on your car. Spend your winnings on upgrades, from engine efficiency to downforce.</p>
+          <fieldset class="options">
+            <legend class="sr-only">Preview the No. 27 car</legend>
+            <label><input type="radio" name="build" value="factory" aria-controls="factory"><span>Factory</span></label>
+            <label><input type="radio" name="build" value="number" aria-controls="number"><span>No. 27</span></label>
+            <label><input type="radio" name="build" value="sponsors" aria-controls="sponsors" checked><span>Sponsored</span></label>
+          </fieldset>
+        </div>
+        <div class="photo builds" aria-live="polite">
+          <img id="factory" src="images/factory-1266.webp" srcset="images/factory-1266.webp 1266w, images/factory-2110.webp 2110w"
+               sizes="(max-width: 760px) 155vw, (max-width: 1454px) 85vw, 1225px" width="2110" height="975"
+               alt="The factory Revvy XS in plain white." loading="lazy" decoding="async">
+          <img id="number" src="images/number-1266.webp" srcset="images/number-1266.webp 1266w, images/number-2110.webp 2110w"
+               sizes="(max-width: 760px) 155vw, (max-width: 1454px) 85vw, 1225px" width="2110" height="975"
+               alt="The black No. 27 with silver and red stripes before signing sponsors." loading="lazy" decoding="async">
+          <img id="sponsors" src="images/sponsors-1266.webp" srcset="images/sponsors-1266.webp 1266w, images/sponsors-2110.webp 2110w"
+               sizes="(max-width: 760px) 155vw, (max-width: 1454px) 85vw, 1225px" width="2110" height="975"
+               alt="The finished No. 27 with blue paint, King on the hood and sponsor decals on the fender." loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="racing" aria-labelledby="racing-heading">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="kicker"><span class="stripes" aria-hidden="true"></span>On the track</p>
+          <h2 id="racing-heading">Race weekend</h2>
+          <dl class="sessions">
+            <div><dt>Practice</dt><dd>Run solo laps to find your line and braking points.</dd></div>
+            <div><dt>Qualifying</dt><dd>Your two-lap average sets your spot on the grid.</dd></div>
+            <div><dt>Race</dt><dd>Use the draft to set up a pass. Listen to your pit chief for fuel and tire calls.</dd></div>
+          </dl>
+        </div>
+        <div class="photo">
+          <img src="images/race-768.webp" srcset="images/race-768.webp 768w, images/race-1440.webp 1440w"
+               sizes="(max-width: 760px) 90vw, (max-width: 1454px) 49vw, 704px" width="1440" height="720"
+               alt="The No. 33 and a black DOG stock car run side by side through a banked turn with the field close behind." loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="feature tint circuits" id="tracks" aria-labelledby="tracks-heading">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker"><span class="stripes" aria-hidden="true"></span>Speedways</p>
+          <h2 id="tracks-heading">16 unique tracks</h2>
+          <p>Fight for the inside lane on a short track or ride the draft in a 40-car pack on a superspeedway.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img class="track-shot" src="images/tennessee-560.webp" srcset="images/tennessee-560.webp 560w, images/tennessee-960.webp 960w"
+                 sizes="(max-width: 760px) 90vw, (max-width: 1454px) 29vw, 416px" width="960" height="480"
+                 alt="Cars sweep around Tennessee’s steep banking underneath hot air balloons." loading="lazy" decoding="async">
+            <figcaption class="venue">
+              <img src="images/map-tennessee.png" width="240" height="135" alt="" aria-hidden="true" loading="lazy">
+              <div><strong>Tennessee Speedway</strong><span>Laurel Bend, TN</span></div>
+            </figcaption>
+          </figure>
+          <figure>
+            <img class="track-shot" src="images/king-ring-560.webp" srcset="images/king-ring-560.webp 560w, images/king-ring-960.webp 960w"
+                 sizes="(max-width: 760px) 90vw, (max-width: 1454px) 29vw, 416px" width="960" height="480"
+                 alt="A grandstand view of the King Ring frontstretch and pit road." loading="lazy" decoding="async">
+            <figcaption class="venue">
+              <img src="images/map-king-ring.png" width="240" height="135" alt="" aria-hidden="true" loading="lazy">
+              <div><strong>King Ring</strong><span>Millwick, DE</span></div>
+            </figcaption>
+          </figure>
+          <figure>
+            <img class="track-shot" src="images/gulf-coast-560.webp" srcset="images/gulf-coast-560.webp 560w, images/gulf-coast-960.webp 960w"
+                 sizes="(max-width: 760px) 90vw, (max-width: 1454px) 29vw, 416px" width="960" height="480"
+                 alt="A line of cars drafts past the striped lighthouse on the Gulf Coast." loading="lazy" decoding="async">
+            <figcaption class="venue">
+              <img src="images/map-gulf-coast.png" width="240" height="135" alt="" aria-hidden="true" loading="lazy">
+              <div><strong>Gulf Coast Superspeedway</strong><span>Gulf Shores, AL</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature trophies" id="trophies" aria-labelledby="trophy-heading">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker"><span class="stripes" aria-hidden="true"></span>Trophy room</p>
+          <h2 id="trophy-heading">Can you go <span>all gold?</span></h2>
+          <p>Every race win earns a trophy. Your difficulty sets the color of its base.</p>
+        </div>
+        <div class="finishes">
+          <figure>
+            <img src="images/king-ring-trophies.png" alt="King Ring 250 crown on a black Rookie base." width="1888" height="450" loading="lazy">
+            <figcaption>Rookie <span>Black</span></figcaption>
+          </figure>
+          <figure>
+            <img src="images/king-ring-trophies.png" alt="King Ring 250 crown on a silver Pro base." width="1888" height="450" loading="lazy">
+            <figcaption>Pro <span>Silver</span></figcaption>
+          </figure>
+          <figure>
+            <img src="images/king-ring-trophies.png" alt="King Ring 250 crown on a gold Cup Series base." width="1888" height="450" loading="lazy">
+            <figcaption>Cup Series <span>Gold</span></figcaption>
+          </figure>
+        </div>
+        <div class="split reverse">
+          <div class="copy">
+            <h3>Ten wins. One title.</h3>
+            <p>For an all-gold season, win all ten points races and the championship on Cup Series, the toughest difficulty.</p>
+            <p>The lowest difficulty you use in a points race sets the finish on your championship cup. Run one race on Pro and the best you can earn for that season’s title is silver.</p>
+          </div>
+          <div class="photo">
+            <img src="images/trophy-room-768.webp" srcset="images/trophy-room-768.webp 768w, images/trophy-room-1440.webp 1440w"
+                 sizes="(max-width: 760px) 90vw, (max-width: 1454px) 49vw, 704px" width="1440" height="810"
+                 alt="Six team cars parked in front of their trophy cabinets in the FASCAR trophy room." loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission" id="mission" aria-labelledby="mission-heading">
+      <img src="images/photo-finish-768.webp" srcset="images/photo-finish-768.webp 768w, images/photo-finish-1536.webp 1536w"
+           sizes="(max-width: 760px) 100vw, 62vw" width="1536" height="768" loading="lazy" decoding="async"
+           alt="An overhead view of two stock cars crossing the stripe together at Dyyson.">
+      <div class="wrap">
+        <p class="kicker"><span class="stripes" aria-hidden="true"></span>Our mission</p>
+        <h2 id="mission-heading">We want to build the <span>best multiplayer racing game</span> on mobile.</h2>
+        <p>That means close racing, dependable servers and AI that makes you work for every pass.</p>
+        <p>We want lifelong fans to feel the tension of the last lap, and new fans to discover stock car racing and the wider world of motorsport.</p>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <span>© 2026 FASCAR Productions</span>
-    <nav aria-label="Player information">
-      <a href="privacy/#families">For parents</a>
-      <a href="privacy/#contact">Privacy contact</a>
-    </nav>
+    <div class="wrap footer-inner">
+      <div class="publisher">
+        <img src="images/wordmark.png" alt="FASCAR" width="820" height="184">
+        <span>© 2026 FASCAR Productions</span>
+      </div>
+      <nav aria-label="Player information">
+        <a href="privacy/">Privacy policy</a>
+        <a href="privacy/#families">For parents</a>
+        <a href="privacy/#contact">Privacy contact</a>
+      </nav>
+      <a href="#top" class="to-top" aria-label="Back to top">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 21V4m-7 7 7-7 7 7"/></svg>
+      </a>
+    </div>
   </footer>
 </body>
 </html>
